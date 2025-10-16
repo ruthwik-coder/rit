@@ -1,0 +1,15 @@
+--2025-09-22 14:53:34--  https://www.google.com/imgres?q=bhagat%20singh
+Resolving www.google.com (www.google.com)... 142.251.221.164, 2404:6800:4007:802::2004
+Connecting to www.google.com (www.google.com)|142.251.221.164|:443... connected.
+HTTP request sent, awaiting response... 301 Moved Permanently
+Location: https://www.google.com/imghp [following]
+--2025-09-22 14:53:35--  https://www.google.com/imghp
+Reusing existing connection to www.google.com:443.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘imgres?q=bhagat singh’
+
+imgres?q=bhagat singh                 [<=>                                                          ]       0  --.-KB/s               imgres?q=bhagat singh                 [ <=>                                                         ]  15.78K  --.-KB/s    in 0.04s   
+
+2025-09-22 14:53:35 (390 KB/s) - ‘imgres?q=bhagat singh’ saved [16158]
+

@@ -1,0 +1,31 @@
+user@hostname :~$
+user - is the current user
+hostname is the system user name
+~ is the current directory it represnts your 
+$ is for normal users it accepts the commands you put after the $
+
+-------------------------
+
+
+pwd  , print working directory
+    - lets you know where you are
+ mkdir -make directory in the current folder
+  
+cd         change directory 
+cd .. -    go up one level
+cd ~      takes you back to the home directory
+
+------------------------------------------------------------
+
+ls  - lists the files in the directory
+touch - creates an empty files
+
+cal
+echo 
+
+cat
+
+ls -l -t u s  lp man who ami
+uptime sudo find grep gedit wc -l -w c 
+cp mv cut head tail chmod 
+
